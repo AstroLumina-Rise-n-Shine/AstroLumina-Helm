@@ -18,9 +18,15 @@ blueGreen:
     astrology-api: blue # LIVE
     booking-api: blue # LIVE
     payment-api: blue # LIVE
+  # Hostnames include platform (lbvrt/qm) and environment (stg) prefixes.
+  # Both local (lbvrt) and remote (qm) hostnames are supported.
   nodeNames:
-    blue: rke2-worker-daniel-pirvu-01
-    green: rke2-worker-daniel-pirvu-02
+    blue:
+      - rke2-lbvrt-stg-wk-01
+      - rke2-qm-stg-wk-01
+    green:
+      - rke2-lbvrt-stg-wk-02
+      - rke2-qm-stg-wk-02
 
 # Pinned image tags per color (source of truth in git, mirrors the Compose
 # staging versions.env — keep them in parity). Same value on both colors =
