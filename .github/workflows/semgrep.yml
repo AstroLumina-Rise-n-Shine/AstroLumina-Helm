@@ -9,7 +9,7 @@ jobs:
     name: Semgrep OSS
     runs-on: ubuntu-latest
     container:
-      image: semgrep/semgrep:1.182.0
+      image: semgrep/semgrep:1.188.0
     if: (github.actor != 'github-actions[bot]')
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
@@ -39,7 +39,7 @@ jobs:
           always() && steps.semgrep.outcome == 'success' &&
           steps.filter_sarif.outcome == 'success'
         uses: >-
-          github/codeql-action/upload-sarif@9b3254085494b55a0f7c4c2b3d2d52cc712ce370
+          github/codeql-action/upload-sarif@915412ff23e8b7659517e607487dbeae018f2934
         with:
           sarif_file: semgrep.sarif
           category: semgrep
