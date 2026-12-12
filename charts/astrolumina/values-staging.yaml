@@ -17,7 +17,7 @@ blueGreen:
     frontend: blue # LIVE
     astrology-api: blue # LIVE
     booking-api: blue # LIVE
-    payment-api: blue # LIVE
+    payment-api: green # LIVE
   # Hostnames include platform (lbvrt/qm) and environment (stg) prefixes.
   # Both local (lbvrt) and remote (qm) hostnames are supported.
   nodeNames:
@@ -42,7 +42,7 @@ imageTags:
     frontend: 2.0.28
     astrology-api: 2.0.25
     booking-api: 2.0.20
-    payment-api: 2.0.22
+    payment-api: 2.0.23
 
 replicas: 1
 
